@@ -13,6 +13,7 @@ O ransoware ele é um tipo de malware que criptografa os arquivos da vitima, ten
 O ransoware é um código malicioso que criptografa os dados ou sistemas ao um todo, dentro há instruções que gera e salva uma senha, que busca os arquivos e que criptografa os arquivos.
 
  **Com isso, vamos praticar!** 🎮
+ antes sera criado dois arquivos para ser nossa vitima
 ```ruby
 #Será importado bibliotecas especificas como a cryptography.fernet e a os.
 from cryptography.fernet import Fernet
