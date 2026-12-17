@@ -257,6 +257,9 @@ Que massa e perigoso isso que foi mostrado, esses malwares são executados no co
 * IDE [VS Code](https://code.visualstudio.com/download)
 - Linguagem de programação [Python](https://www.python.org/)
 
+# 📈 Créditos
+
+* Plataforma de aprendizagem [DIO](https://www.dio.me/)
 
 
                    
