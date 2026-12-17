@@ -5,7 +5,7 @@ Documentação de como é por trás de um malware, será descrito como é constr
 >[!important]
    ⚠️ **Tudo que será demonstrado aqui, será feito em um local controlado e seguro!**
 
-# 👾Ransoware
+# 👾 Ransoware
 >[!note]
 O ransoware ele é um tipo de malware que criptografa os arquivos da vitima, tendo como único jeito de descriptografar é pagando em BTC, logo depois do pagamento eles darão a chave para descriptografar.
 
@@ -253,6 +253,9 @@ Que massa e perigoso isso que foi mostrado, esses malwares são executados no co
 
 
 # ⚙ Ferramentas utilizadas. 
+
+* IDE [VS Code](https://code.visualstudio.com/download)
+- Linguagem de programação [Python](https://www.python.org/)
 
 
 
