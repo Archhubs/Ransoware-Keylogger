@@ -240,6 +240,21 @@ with keyboard.Listener(on_press=on_press) as listener:
 Com tudo pronto é só executar o código e esperar o e-mail com as coisas capturadas.
 
 # 🔒 Protection
-Que massa e perigoso isso que foi mostrado, esses malwares são executados dia a dia sem ninguém saber e caem neles por descuido.
+Que massa e perigoso isso que foi mostrado, esses malwares são executados no cotidiano sem ninguém saber, muitas pessoas caem por descuido. </br> Mostrarei agora formas de mitigar com as chances de cair nesses malwares. </br>
+
+| Meios | Porque |
+| ---- | ---- |  
+| 1.2FA | Ajuda na segurança da conta, caso consigam entra terá uma 2° barreira. |
+| 2.Firewall | Configurado da forma certa ele barra indivíduos maliciosos. |
+| 3.Antivirus | Detecta e tira alguns malwares dentre eles o ransoware. |
+| 4.Concientização | Enfatizar informações sobre cuidados que as pessoas deve ter na internet e um ótimo ponto na segurança digital. |
+| 5.Manitoramento nas aplicações | Verificar comportamentos que tenha um padrão duvidoso também é um bom ponto. |
+| 6.Ferramentas isoladas | Usar softwares como VMs ou Sandbox para a verificar documentos, arquivos, etc é essencial para não comprometer a empresa ou seu PC. | 
+
+
+# ⚙ Ferramentas utilizadas. 
+
+
+
                    
 
