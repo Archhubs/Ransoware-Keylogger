@@ -165,4 +165,6 @@ with keyboard.Listener(on_press=on_press) as listener:
     listener.join()
 ````
 Agora é só executar que ele começa a pegar tudo que é digitado e aloca ao um arquivo `.txt`. </br>
-* ele ficara em 2° plano, mas ele fica exposto, para deixa-lo furtivo basta modificar o nome do codigo fonte colocando `w` se for windows
+* ele ficara em 2° plano, mas ele fica exposto, para deixa-lo furtivo basta modificar o nome do codigo fonte colocando `w` se for windows.
+
+<img width="94" height="26" alt="dssss" src="https://github.com/user-attachments/assets/cbd642a3-3092-4d8d-a4db-fc1daaa1bd8e" />  
