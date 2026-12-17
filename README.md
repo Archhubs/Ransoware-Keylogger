@@ -164,4 +164,4 @@ def on_press(key):
 with keyboard.Listener(on_press=on_press) as listener:
     listener.join()
 ````
-Agora é só executar que ele começa a pegar tudo que é digitado.
+Agora é só executar que ele começa a pegar tudo que é digitado e aloca ao um Arquivo `.txt`.
